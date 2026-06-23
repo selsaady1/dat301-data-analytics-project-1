@@ -4,6 +4,8 @@
 
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-0a7?style=flat-square) ![Google Slides](https://img.shields.io/badge/Google_Slides-0a7?style=flat-square) 
 
+![Data Analytics — Project 1](images/diagram.png)
+
 ### 🌐 Live project page → **https://selsaady1.github.io/dat301-data-analytics-project-1/**
 
 ## Overview
@@ -19,9 +21,13 @@ The project was structured as a presentation-based deliverable for a data analyt
 ## Repository Structure
 ```
 .gitignore
+.nojekyll
 LICENSE
 README.md
 docs/DAT 301 Module 4／5: Project1.pptx
+images/diagram.png
+images/diagram.svg
+index.html
 ```
 
 ## Results
